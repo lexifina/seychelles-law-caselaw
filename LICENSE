@@ -1,0 +1,8 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the courts of the Republic of Seychelles. Sources and their terms:
+
+- Seychelles Legal Information Institute (SeyLII), https://seylii.org/ . SeyLII's terms of use (https://www.seylii.org/seylii/i/en/item/5229/index.do, read 2026-12-07) license primary and secondary law content under Creative Commons Attribution-NonCommercial 4.0 International (https://creativecommons.org/licenses/by-nc/4.0/), noting that national case law may be under more permissive terms, and ask users not to scrape or bulk-download the site. The copies used here were read from public web archives (Common Crawl, https://commoncrawl.org/, and the Internet Archive, https://web.archive.org/), not from SeyLII's site; each file names its archived copy and SeyLII as the source. Attribution: Seychelles Legal Information Institute (SeyLII). Use: free, non-commercial public access.
+- Judiciary of Seychelles, https://www.judiciary.sc/resources/court-decisions/ . The site states no licence for the decisions it publishes; they are reproduced as public court records with the source named.
+
+The texts are reproduced unchanged (HTML or PDF text layer converted to plain text), with the source named in each file and commit (`Source:`). Protected matters are left out (see README). Anyone reusing the decisions must follow the source's terms above, including SeyLII's non-commercial licence where it applies.

@@ -1,0 +1,11 @@
+{
+  "path": "seychelles/national/caselaw",
+  "name": "Seychelles: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "sc/national/caselaw",
+  "coverage": "3,131 decisions of the Seychelles Court of Appeal, Supreme Court and Constitutional Court, one file and one commit each, dated the day of decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
