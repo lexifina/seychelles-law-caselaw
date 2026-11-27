@@ -1,0 +1,10 @@
+The decisions come from the Judiciary of Seychelles, https://www.judiciary.sc ("Decisions handed down by the
+courts"), as published there. Judicial decisions are official texts of the Republic of Seychelles; the site states
+no licence of its own. Each decision's source URL is in its file and in data/sources.csv.
+
+Changes made by Lexifina: the text layer of each PDF is copied as published, page breaks as blank lines; a short
+header (court, date, source) is added. The wording is not changed.
+
+Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the scripts)
+are dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
